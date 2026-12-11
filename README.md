@@ -134,69 +134,85 @@ Index time 0.06 s · query latency 8–29 ms · one database per project.
 
 <p align="center"><b>Tools I've shipped with — not tools I've watched a video about.</b></p>
 
+<p align="center"><b>01 · LANGUAGES</b></p>
+
 <p align="center">
-  <b>01 · LANGUAGES</b><br/>
   <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=f5c542" alt="Python" height="28"/>
   <img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=f5c542" alt="Java" height="28"/>
   <img src="https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=f5c542" alt="C++" height="28"/>
   <img src="https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=f5c542" alt="C" height="28"/>
-  <br/>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge" alt="SQL" height="28"/>
   <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=f5c542" alt="HTML5" height="28"/>
   <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=f5c542" alt="CSS3" height="28"/>
 </p>
 
+<p align="center"><b>02 · VISION & ML</b></p>
+
 <p align="center">
-  <b>02 · VISION & ML</b><br/>
   <img src="https://img.shields.io/badge/YOLOv8-000000?style=for-the-badge" alt="YOLOv8" height="28"/>
   <img src="https://img.shields.io/badge/OpenCV-000000?style=for-the-badge&logo=opencv&logoColor=f5c542" alt="OpenCV" height="28"/>
   <img src="https://img.shields.io/badge/FaceNet-000000?style=for-the-badge" alt="FaceNet" height="28"/>
   <img src="https://img.shields.io/badge/DeepFace-000000?style=for-the-badge" alt="DeepFace" height="28"/>
   <img src="https://img.shields.io/badge/TensorFlow-000000?style=for-the-badge&logo=tensorflow&logoColor=f5c542" alt="TensorFlow" height="28"/>
-  <br/>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Keras-000000?style=for-the-badge&logo=keras&logoColor=f5c542" alt="Keras" height="28"/>
   <img src="https://img.shields.io/badge/scikit--learn-000000?style=for-the-badge&logo=scikitlearn&logoColor=f5c542" alt="scikit-learn" height="28"/>
   <img src="https://img.shields.io/badge/NumPy-000000?style=for-the-badge&logo=numpy&logoColor=f5c542" alt="NumPy" height="28"/>
   <img src="https://img.shields.io/badge/Pandas-000000?style=for-the-badge&logo=pandas&logoColor=f5c542" alt="Pandas" height="28"/>
 </p>
 
+<p align="center"><b>03 · BACKEND & DATA</b></p>
+
 <p align="center">
-  <b>03 · BACKEND & DATA</b><br/>
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=f5c542" alt="Flask" height="28"/>
   <img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=f5c542" alt="Node.js" height="28"/>
   <img src="https://img.shields.io/badge/REST_APIs-000000?style=for-the-badge" alt="REST APIs" height="28"/>
-  <br/>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/SQLite-000000?style=for-the-badge&logo=sqlite&logoColor=f5c542" alt="SQLite" height="28"/>
   <img src="https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=f5c542" alt="MongoDB" height="28"/>
   <img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=f5c542" alt="MySQL" height="28"/>
 </p>
 
+<p align="center"><b>04 · INFRASTRUCTURE</b></p>
+
 <p align="center">
-  <b>04 · INFRASTRUCTURE</b><br/>
   <img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=f5c542" alt="Docker" height="28"/>
   <img src="https://img.shields.io/badge/Terraform-000000?style=for-the-badge&logo=terraform&logoColor=f5c542" alt="Terraform" height="28"/>
   <img src="https://img.shields.io/badge/AWS-000000?style=for-the-badge&logo=amazonwebservices&logoColor=f5c542" alt="AWS" height="28"/>
   <img src="https://img.shields.io/badge/Azure-000000?style=for-the-badge&logo=microsoftazure&logoColor=f5c542" alt="Azure" height="28"/>
-  <br/>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=f5c542" alt="Linux" height="28"/>
   <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=f5c542" alt="Git" height="28"/>
   <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=f5c542" alt="GitHub" height="28"/>
 </p>
 
+<p align="center"><b>05 · FRONTEND</b></p>
+
 <p align="center">
-  <b>05 · FRONTEND</b><br/>
   <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=f5c542" alt="React" height="28"/>
   <img src="https://img.shields.io/badge/Vite-000000?style=for-the-badge&logo=vite&logoColor=f5c542" alt="Vite" height="28"/>
   <img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=f5c542" alt="Tailwind CSS" height="28"/>
   <img src="https://img.shields.io/badge/Chart.js-000000?style=for-the-badge&logo=chartdotjs&logoColor=f5c542" alt="Chart.js" height="28"/>
 </p>
 
+<p align="center"><b>06 · AI PAIR / DEV TOOLING</b></p>
+
 <p align="center">
-  <b>06 · AI PAIR / DEV TOOLING</b><br/>
   <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge" alt="Cursor" height="28"/>
   <img src="https://img.shields.io/badge/Claude-000000?style=for-the-badge" alt="Claude" height="28"/>
   <img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge" alt="Codex" height="28"/>
-  <br/>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge" alt="Ollama" height="28"/>
   <img src="https://img.shields.io/badge/OpenCode-000000?style=for-the-badge" alt="OpenCode" height="28"/>
   <img src="https://img.shields.io/badge/Antigravity-000000?style=for-the-badge" alt="Antigravity" height="28"/>
