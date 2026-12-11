@@ -116,10 +116,10 @@ Index time 0.06 s · query latency 8–29 ms · one database per project.
 
 <p align="center">
   <a href="https://github.com/sujalkumar1029-gif/SmartAttend">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sujalkumar1029-gif&repo=SmartAttend&theme=dark&bg_color=05070b&title_color=f5c542&icon_color=f5c542&text_color=c9d1d9&border_color=2a2f3a" height="120" alt="SmartAttend repository"/>
+    <img src="./assets/case-smartattend.svg" width="48%" alt="Case 001 — SmartAttend: attendance from a single classroom photo"/>
   </a>
   <a href="https://github.com/sujalkumar1029-gif/pocketdex-mcp">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sujalkumar1029-gif&repo=pocketdex-mcp&theme=dark&bg_color=05070b&title_color=f5c542&icon_color=f5c542&text_color=c9d1d9&border_color=2a2f3a" height="120" alt="PocketDex MCP repository"/>
+    <img src="./assets/case-pocketdex.svg" width="48%" alt="Case 002 — PocketDex MCP: a local code index for AI agents"/>
   </a>
 </p>
 
@@ -127,7 +127,7 @@ Index time 0.06 s · query latency 8–29 ms · one database per project.
 
 ## 🛠️ 05 · THE UTILITY BELT
 
-**Languages**
+**`01` · LANGUAGES**
 ![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=f5c542)
 ![Java](https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=f5c542)
 ![C++](https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=f5c542)
@@ -136,7 +136,7 @@ Index time 0.06 s · query latency 8–29 ms · one database per project.
 ![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=f5c542)
 ![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=f5c542)
 
-**Vision & ML**
+**`02` · VISION & ML**
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-000000?style=for-the-badge)
 ![OpenCV](https://img.shields.io/badge/OpenCV-000000?style=for-the-badge&logo=opencv&logoColor=f5c542)
 ![FaceNet](https://img.shields.io/badge/FaceNet-000000?style=for-the-badge)
@@ -147,7 +147,7 @@ Index time 0.06 s · query latency 8–29 ms · one database per project.
 ![NumPy](https://img.shields.io/badge/NumPy-000000?style=for-the-badge&logo=numpy&logoColor=f5c542)
 ![Pandas](https://img.shields.io/badge/Pandas-000000?style=for-the-badge&logo=pandas&logoColor=f5c542)
 
-**Backend & Data**
+**`03` · BACKEND & DATA**
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=f5c542)
 ![Node.js](https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=f5c542)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-000000?style=for-the-badge)
@@ -155,7 +155,7 @@ Index time 0.06 s · query latency 8–29 ms · one database per project.
 ![MongoDB](https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=f5c542)
 ![MySQL](https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=f5c542)
 
-**Infrastructure**
+**`04` · INFRASTRUCTURE**
 ![Docker](https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=f5c542)
 ![Terraform](https://img.shields.io/badge/Terraform-000000?style=for-the-badge&logo=terraform&logoColor=f5c542)
 ![AWS](https://img.shields.io/badge/AWS-000000?style=for-the-badge&logo=amazonwebservices&logoColor=f5c542)
@@ -164,13 +164,13 @@ Index time 0.06 s · query latency 8–29 ms · one database per project.
 ![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=f5c542)
 ![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=f5c542)
 
-**Frontend**
+**`05` · FRONTEND**
 ![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=f5c542)
 ![Vite](https://img.shields.io/badge/Vite-000000?style=for-the-badge&logo=vite&logoColor=f5c542)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=f5c542)
 ![Chart.js](https://img.shields.io/badge/Chart.js-000000?style=for-the-badge&logo=chartdotjs&logoColor=f5c542)
 
-**AI pair / dev tooling**
+**`06` · AI PAIR / DEV TOOLING**
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge)
 ![Claude](https://img.shields.io/badge/Claude-000000?style=for-the-badge)
 ![Codex](https://img.shields.io/badge/Codex-000000?style=for-the-badge)
@@ -199,19 +199,23 @@ flowchart LR
 
 ---
 
-## 📡 07 · SURVEILLANCE
+## 📡 07 · THE WATCHTOWER
+
+Not a vanity dashboard. A status board for the next mission.
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sujalkumar1029-gif&show_icons=true&hide_rank=true&theme=dark&bg_color=05070b&title_color=f5c542&text_color=c9d1d9&icon_color=f5c542&border_color=2a2f3a" height="165" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sujalkumar1029-gif&layout=compact&langs_count=8&theme=dark&bg_color=05070b&title_color=f5c542&text_color=c9d1d9&border_color=2a2f3a" height="165" alt="Top languages"/>
+  <img src="./assets/watchtower.svg" width="100%" alt="Watchtower telemetry: 04 active cases, vision + backend, open to work, shipping"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/sujalkumar1029-gif?style=for-the-badge&logo=github&logoColor=f5c542&label=FOLLOWERS&labelColor=000000&color=f5c542" alt="GitHub followers"/>
+  <img src="https://img.shields.io/github/repos/sujalkumar1029-gif?style=for-the-badge&logo=gitbook&logoColor=f5c542&label=PUBLIC%20REPOS&labelColor=000000&color=f5c542" alt="Public repositories"/>
+  <img src="https://img.shields.io/github/commit-activity/y/sujalkumar1029-gif?style=for-the-badge&logo=git&logoColor=f5c542&label=COMMITS%20%2F%20YEAR&labelColor=000000&color=f5c542" alt="Commits per year"/>
+  <img src="https://komarev.com/ghpvc/?username=sujalkumar1029-gif&style=for-the-badge&label=PROFILE%20VIEWS&color=f5c542&labelColor=000000" alt="Profile views"/>
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=sujalkumar1029-gif&theme=dark&background=05070b&border=2a2f3a&stroke=f5c542&ring=f5c542&fire=f5c542&currStreakLabel=f5c542&sideLabels=c9d1d9&dates=7d8899&sideNums=c9d1d9" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sujalkumar1029-gif&bg_color=05070b&color=c9d1d9&line=f5c542&point=ffe9a8&area=true&hide_border=true" alt="Contribution activity"/>
 </p>
 
 <details>
@@ -237,7 +241,13 @@ flowchart LR
 
 ---
 
-## 📟 08 · SIGNAL
+## 📟 08 · LIGHT THE SIGNAL
+
+<p align="center">
+  <a href="mailto:sujalkumar1029@gmail.com?subject=BAT-SIGNAL">
+    <img src="./assets/signal-cta.svg" width="100%" alt="Light the signal — email sujalkumar1029@gmail.com"/>
+  </a>
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sujalkumar1029/">
@@ -254,7 +264,25 @@ flowchart LR
 <p align="center"><sub>Usually replies within 24 hours. If it's urgent, put <b>BAT-SIGNAL</b> in the subject.</sub></p>
 
 <p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%"/>
+  <img src="./assets/footer-gotham.svg" width="100%" alt="Built in the dark. Shipped in the open."/>
 </p>
 
-<p align="center"><sub>Built in the dark. Shipped in the open.</sub></p>
+<details>
+<summary><b>🦇 ACCESS GRANTED — you found the Batcave</b></summary>
+
+<br/>
+
+```text
+        /\                 /\
+       /  \               /  \
+      /    \             /    \
+     /      \___________/      \
+    /       /           \       \
+   /_______/             \_______\
+```
+
+You scrolled to the bottom of a README, at night, on purpose. That's exactly the kind of persistence I want on the team.
+
+**Hiring? Light the signal → [sujalkumar1029@gmail.com](mailto:sujalkumar1029@gmail.com)**
+
+</details>
