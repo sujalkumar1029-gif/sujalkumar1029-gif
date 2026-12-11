@@ -1,34 +1,36 @@
 <p align="center">
-  <img src="./assets/hero-gotham.svg" alt="Sujal Kumar — AI/ML engineer. A bat signal over a rainy Gotham skyline." width="100%"/>
+  <img src="./assets/hero-gotham.svg" alt="A 3D isometric Gotham City block at night — rain, gold windows, and a bat signal. Sujal Kumar, AI/ML engineer." width="100%"/>
 </p>
 
-> **THE BRIEF** — Student AI/ML engineer. I build computer-vision systems end to end: model → API → container → cloud. I care about the unglamorous part — the part that still works at 3 a.m.
+> **SIGNAL ACQUIRED** — I'm Sujal Kumar, a student AI/ML engineer who ships computer-vision systems and the backends that keep them honest. Open to AI/ML and backend roles.
 >
-> **Currently open to AI/ML and backend roles.**
+> **The rule:** if it only works in the demo, it doesn't work.
 
----
+<h2 align="center"><img src="./assets/hdr-brief.svg" alt="01 — The Brief" width="100%"/></h2>
 
-## 🦇 01 · THE BRIEF
+I build the part of AI that has to work when nobody is watching.
 
-I don't collect frameworks. I ship systems that have to survive real inputs — blurry classroom photos, noisy data, a cold server, a user who clicks the wrong thing.
+A model is easy to impress with. A photograph of a real classroom — overexposed on one side, a face turned forty degrees, two students in the same hoodie — is not. The job starts where the notebook ends: the blur, the retry, the cold container, the user who clicks twice.
 
-Most of what I know came from breaking things in public: training models, reading tracebacks, arguing with a Dockerfile, and writing the README I wished existed. The bat signal below is the fun part. The discipline underneath is the point.
+Most of what I know came from shipping in public with an AI pair. Not from collecting certificates. The bat signal is decoration. **The discipline is the product.**
 
-|  |  |
+| | |
 |---|---|
 | **Role** | Student AI/ML engineer · backend developer |
-| **Focus** | Computer vision in production · scalable backend systems |
-| **Building** | Vision pipelines · agent tooling · infra that doesn't page me at 3 a.m. |
-| **Open to** | AI/ML roles · backend architecture · internships |
+| **Focus** | Computer vision that survives production · backend systems that stay boring |
+| **Building** | Vision pipelines · agent tooling · infra I don't have to babysit |
+| **Open to** | AI/ML roles · backend engineering · internships |
 | **Operating mode** | Ship small · measure · document · repeat |
+| **Coordinates** | Gotham after dark, usually. Remote and flexible otherwise. |
 
----
-
-## 🖥️ 02 · BATCOMPUTER // WHOAMI
+<h2 align="center"><img src="./assets/hdr-batcomputer.svg" alt="02 — Batcomputer: whoami" width="100%"/></h2>
 
 ```console
-sujal@batcave:~$ whoami
+sujal@batcave:~$ whoami --verbose
 sujal_kumar
+  role     :: AI/ML engineer, still in training, shipping anyway
+  stack    :: computer vision · backend · infrastructure
+  default  :: reads the traceback before touching the code
 
 sujal@batcave:~$ cat mission.txt
 Build vision systems that hold up outside the demo.
@@ -41,11 +43,15 @@ sujal@batcave:~$ git log -1 --format='%s'
 ship the loop, not the file
 ```
 
----
+<h2 align="center"><img src="./assets/hdr-field-training.svg" alt="03 — Field training: eight protocols" width="100%"/></h2>
 
-## 🎓 03 · FIELD TRAINING
+**Eight protocols I didn't learn from a course.** I learned them by shipping real repos with an AI pair — one diff, one traceback, one deploy at a time.
 
-**Eight protocols I didn't learn from a course.** I learned them by shipping real repos with an AI pair — one diff, one traceback, one deploy at a time. The model carries the flashlight. I still have to walk into the alley.
+<p align="center">
+  <img src="./assets/protocol-stack.svg" width="100%" alt="Eight field-training protocols: brief, crime scene, forensics, review, blueprint, trap, rooftop, case file"/>
+</p>
+
+The model carries the flashlight. I still have to walk into the alley.
 
 | # | Protocol | What it actually means |
 |---|---|---|
@@ -66,22 +72,21 @@ brief → repro → spec → build → verify → ship → document ─┐
   └────────────────── next iteration ────────────────────┘
 ```
 
----
+<h2 align="center"><img src="./assets/hdr-case-files.svg" alt="04 — Case files" width="100%"/></h2>
 
-## 📁 04 · CASE FILES
+Two flagships, two open files. Every one of them taught me something a tutorial couldn't.
 
 ### `CASE 001` — SmartAttend
 
-> *Take one classroom photo. Mark the attendance. Don't get it wrong.*
+> *One classroom photo. Thirty faces. Don't get it wrong.*
 
-Full-stack facial-recognition attendance platform built with **YOLOv8 + OpenCV + DeepFace/FaceNet + Flask**. Co-owned with [@srj7042](https://github.com/srj7042).
+A full-stack facial-recognition attendance platform built with **YOLOv8 + OpenCV + DeepFace/FaceNet + Flask**. Co-owned with [@srj7042](https://github.com/srj7042).
 
-The interesting problems were all in the edges:
-
-- **Blur and bad lighting** — adaptive unsharp masking, CLAHE on LAB, bicubic crop upscaling, Haar cascade fallback when YOLO finds nothing.
-- **Matching at speed** — 128-d FaceNet embeddings stacked into one matrix; a single BLAS dot product scores every enrolled student in milliseconds.
-- **Long jobs** — attendance runs through a `ThreadPoolExecutor` with live progress streamed to the UI, so the request never times out.
-- **Thresholds that matter** — cosine similarity ≥ 0.55, ensemble top-3 scoring, greedy one-to-one face allocation.
+- **Brief** — a teacher takes one wide shot and trusts the roll.
+- **Build** — detect → crop → upscale → CLAHE → embed → cosine match, with long jobs streamed to the UI so nothing times out.
+- **Break** — blur, backlight, and profiles. Fixed with adaptive unsharp masking, bicubic crops, Haar fallback, and an ensemble top-3 vote.
+- **Numbers** — 128-d embeddings in one matrix, a BLAS dot product per roster, cosine similarity ≥ 0.55, greedy one-to-one assignment.
+- **Lesson** — the model is 10% of the product. The other 90% is failure handling.
 
 **Stack:** Python · YOLOv8 · OpenCV · DeepFace · FaceNet · Flask · SQLite · Web Workers
 
@@ -103,16 +108,18 @@ A local code index for AI agents, served over **MCP**. One Python file, zero dep
 
 Index time 0.06 s · query latency 8–29 ms · one database per project.
 
+- **Lesson** — context is a budget. Spend it on the answer, not the haystack.
+
 [**Repository →**](https://github.com/sujalkumar1029-gif/pocketdex-mcp)
 
 ---
 
 ### `OPEN CASES`
 
-| Case | What it is |
-|---|---|
-| **civic-intelligence-platform** | AI + sentiment analysis that turns citizen complaints and social data into civic issue signals. [Repo →](https://github.com/sujalkumar1029-gif/civic-intelligence-platform) |
-| **DevFlow-AI** | A multi-agent AI engineering workflow wired into Switch and Mattermost. [Repo →](https://github.com/sujalkumar1029-gif/DevFlow-AI) |
+| Case | What it is | Signal |
+|---|---|---|
+| **civic-intelligence-platform** | AI + sentiment analysis that turns citizen complaints and social data into civic issue signals. [Repo →](https://github.com/sujalkumar1029-gif/civic-intelligence-platform) | TypeScript · NLP · dashboards |
+| **DevFlow-AI** | A multi-agent AI engineering workflow wired into Switch and Mattermost. [Repo →](https://github.com/sujalkumar1029-gif/DevFlow-AI) | Agents · orchestration · integrations |
 
 <p align="center">
   <a href="https://github.com/sujalkumar1029-gif/SmartAttend">
@@ -123,66 +130,80 @@ Index time 0.06 s · query latency 8–29 ms · one database per project.
   </a>
 </p>
 
----
+<h2 align="center"><img src="./assets/hdr-utility-belt.svg" alt="05 — The utility belt" width="100%"/></h2>
 
-## 🛠️ 05 · THE UTILITY BELT
+<p align="center"><b>Tools I've shipped with — not tools I've watched a video about.</b></p>
 
-**`01` · LANGUAGES**
-![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=f5c542)
-![Java](https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=f5c542)
-![C++](https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=f5c542)
-![C](https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=f5c542)
-![SQL](https://img.shields.io/badge/SQL-000000?style=for-the-badge)
-![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=f5c542)
-![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=f5c542)
+<p align="center">
+  <b>01 · LANGUAGES</b><br/>
+  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=f5c542" alt="Python" height="28"/>
+  <img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=f5c542" alt="Java" height="28"/>
+  <img src="https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=f5c542" alt="C++" height="28"/>
+  <img src="https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=f5c542" alt="C" height="28"/>
+  <br/>
+  <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge" alt="SQL" height="28"/>
+  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=f5c542" alt="HTML5" height="28"/>
+  <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=f5c542" alt="CSS3" height="28"/>
+</p>
 
-**`02` · VISION & ML**
-![YOLOv8](https://img.shields.io/badge/YOLOv8-000000?style=for-the-badge)
-![OpenCV](https://img.shields.io/badge/OpenCV-000000?style=for-the-badge&logo=opencv&logoColor=f5c542)
-![FaceNet](https://img.shields.io/badge/FaceNet-000000?style=for-the-badge)
-![DeepFace](https://img.shields.io/badge/DeepFace-000000?style=for-the-badge)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-000000?style=for-the-badge&logo=tensorflow&logoColor=f5c542)
-![Keras](https://img.shields.io/badge/Keras-000000?style=for-the-badge&logo=keras&logoColor=f5c542)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-000000?style=for-the-badge&logo=scikitlearn&logoColor=f5c542)
-![NumPy](https://img.shields.io/badge/NumPy-000000?style=for-the-badge&logo=numpy&logoColor=f5c542)
-![Pandas](https://img.shields.io/badge/Pandas-000000?style=for-the-badge&logo=pandas&logoColor=f5c542)
+<p align="center">
+  <b>02 · VISION & ML</b><br/>
+  <img src="https://img.shields.io/badge/YOLOv8-000000?style=for-the-badge" alt="YOLOv8" height="28"/>
+  <img src="https://img.shields.io/badge/OpenCV-000000?style=for-the-badge&logo=opencv&logoColor=f5c542" alt="OpenCV" height="28"/>
+  <img src="https://img.shields.io/badge/FaceNet-000000?style=for-the-badge" alt="FaceNet" height="28"/>
+  <img src="https://img.shields.io/badge/DeepFace-000000?style=for-the-badge" alt="DeepFace" height="28"/>
+  <img src="https://img.shields.io/badge/TensorFlow-000000?style=for-the-badge&logo=tensorflow&logoColor=f5c542" alt="TensorFlow" height="28"/>
+  <br/>
+  <img src="https://img.shields.io/badge/Keras-000000?style=for-the-badge&logo=keras&logoColor=f5c542" alt="Keras" height="28"/>
+  <img src="https://img.shields.io/badge/scikit--learn-000000?style=for-the-badge&logo=scikitlearn&logoColor=f5c542" alt="scikit-learn" height="28"/>
+  <img src="https://img.shields.io/badge/NumPy-000000?style=for-the-badge&logo=numpy&logoColor=f5c542" alt="NumPy" height="28"/>
+  <img src="https://img.shields.io/badge/Pandas-000000?style=for-the-badge&logo=pandas&logoColor=f5c542" alt="Pandas" height="28"/>
+</p>
 
-**`03` · BACKEND & DATA**
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=f5c542)
-![Node.js](https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=f5c542)
-![REST APIs](https://img.shields.io/badge/REST_APIs-000000?style=for-the-badge)
-![SQLite](https://img.shields.io/badge/SQLite-000000?style=for-the-badge&logo=sqlite&logoColor=f5c542)
-![MongoDB](https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=f5c542)
-![MySQL](https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=f5c542)
+<p align="center">
+  <b>03 · BACKEND & DATA</b><br/>
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=f5c542" alt="Flask" height="28"/>
+  <img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=f5c542" alt="Node.js" height="28"/>
+  <img src="https://img.shields.io/badge/REST_APIs-000000?style=for-the-badge" alt="REST APIs" height="28"/>
+  <br/>
+  <img src="https://img.shields.io/badge/SQLite-000000?style=for-the-badge&logo=sqlite&logoColor=f5c542" alt="SQLite" height="28"/>
+  <img src="https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=f5c542" alt="MongoDB" height="28"/>
+  <img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=f5c542" alt="MySQL" height="28"/>
+</p>
 
-**`04` · INFRASTRUCTURE**
-![Docker](https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=f5c542)
-![Terraform](https://img.shields.io/badge/Terraform-000000?style=for-the-badge&logo=terraform&logoColor=f5c542)
-![AWS](https://img.shields.io/badge/AWS-000000?style=for-the-badge&logo=amazonwebservices&logoColor=f5c542)
-![Azure](https://img.shields.io/badge/Azure-000000?style=for-the-badge&logo=microsoftazure&logoColor=f5c542)
-![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=f5c542)
-![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=f5c542)
-![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=f5c542)
+<p align="center">
+  <b>04 · INFRASTRUCTURE</b><br/>
+  <img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=f5c542" alt="Docker" height="28"/>
+  <img src="https://img.shields.io/badge/Terraform-000000?style=for-the-badge&logo=terraform&logoColor=f5c542" alt="Terraform" height="28"/>
+  <img src="https://img.shields.io/badge/AWS-000000?style=for-the-badge&logo=amazonwebservices&logoColor=f5c542" alt="AWS" height="28"/>
+  <img src="https://img.shields.io/badge/Azure-000000?style=for-the-badge&logo=microsoftazure&logoColor=f5c542" alt="Azure" height="28"/>
+  <br/>
+  <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=f5c542" alt="Linux" height="28"/>
+  <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=f5c542" alt="Git" height="28"/>
+  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=f5c542" alt="GitHub" height="28"/>
+</p>
 
-**`05` · FRONTEND**
-![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=f5c542)
-![Vite](https://img.shields.io/badge/Vite-000000?style=for-the-badge&logo=vite&logoColor=f5c542)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=f5c542)
-![Chart.js](https://img.shields.io/badge/Chart.js-000000?style=for-the-badge&logo=chartdotjs&logoColor=f5c542)
+<p align="center">
+  <b>05 · FRONTEND</b><br/>
+  <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=f5c542" alt="React" height="28"/>
+  <img src="https://img.shields.io/badge/Vite-000000?style=for-the-badge&logo=vite&logoColor=f5c542" alt="Vite" height="28"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=f5c542" alt="Tailwind CSS" height="28"/>
+  <img src="https://img.shields.io/badge/Chart.js-000000?style=for-the-badge&logo=chartdotjs&logoColor=f5c542" alt="Chart.js" height="28"/>
+</p>
 
-**`06` · AI PAIR / DEV TOOLING**
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge)
-![Claude](https://img.shields.io/badge/Claude-000000?style=for-the-badge)
-![Codex](https://img.shields.io/badge/Codex-000000?style=for-the-badge)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)
-![OpenCode](https://img.shields.io/badge/OpenCode-000000?style=for-the-badge)
-![Antigravity](https://img.shields.io/badge/Antigravity-000000?style=for-the-badge)
+<p align="center">
+  <b>06 · AI PAIR / DEV TOOLING</b><br/>
+  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge" alt="Cursor" height="28"/>
+  <img src="https://img.shields.io/badge/Claude-000000?style=for-the-badge" alt="Claude" height="28"/>
+  <img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge" alt="Codex" height="28"/>
+  <br/>
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge" alt="Ollama" height="28"/>
+  <img src="https://img.shields.io/badge/OpenCode-000000?style=for-the-badge" alt="OpenCode" height="28"/>
+  <img src="https://img.shields.io/badge/Antigravity-000000?style=for-the-badge" alt="Antigravity" height="28"/>
+</p>
+<h2 align="center"><img src="./assets/hdr-the-loop.svg" alt="06 — The loop" width="100%"/></h2>
 
----
-
-## 🕸️ 06 · THE LOOP
-
-How a feature actually ships around here — not the diagram from the slide deck, the one I run:
+Not the diagram from the slide deck. The one I actually run, including the part where verification fails and pride gets swallowed.
 
 ```mermaid
 flowchart LR
@@ -193,19 +214,36 @@ flowchart LR
   E --> F["06 · SHIP<br/>container → cloud"]
   F --> G["07 · DOCUMENT<br/>README + known issues"]
   G -.->|"next iteration"| A
+  E -.->|"it broke"| B
   classDef s fill:#0b0f16,stroke:#f5c542,color:#ffe9a8,stroke-width:1.5px;
   class A,B,C,D,E,F,G s;
 ```
 
----
+| Phase | Artifact | Exit criteria |
+|---|---|---|
+| `01` Brief | one paragraph + a list of acceptance tests | I can say what "done" means without hand-waving |
+| `02` Repro | the smallest failing input | it fails the same way twice |
+| `03` Spec | interfaces, data shapes, error paths | the edges are named before the code exists |
+| `04` Build | a patch I can explain line by line | no mystery imports, no vibes |
+| `05` Verify | tests, types, a manual click-through | a stranger can run it green |
+| `06` Ship | container, env vars, a rollback path | it survives a restart |
+| `07` Document | run command + known issues | future-me doesn't have to guess |
 
-## 📡 07 · THE WATCHTOWER
+> **The loop is the résumé.** The stack changes. The loop doesn't.
+
+<h2 align="center"><img src="./assets/hdr-watchtower.svg" alt="07 — The watchtower" width="100%"/></h2>
 
 Not a vanity dashboard. A status board for the next mission.
 
 <p align="center">
   <img src="./assets/watchtower.svg" width="100%" alt="Watchtower telemetry: 04 active cases, vision + backend, open to work, shipping"/>
 </p>
+
+| **NOW** | **NEXT** | **NEVER** |
+|---|---|---|
+| Shipping vision pipelines and agent tooling | Model optimization for constrained hardware | Merging a patch I can't explain |
+| Reading tracebacks in the dark | Multi-model serving and deployment patterns | Calling a demo a product |
+| Writing runbooks nobody asked for | Terraform + Azure, end to end | Shipping without a rollback |
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/sujalkumar1029-gif?style=for-the-badge&logo=github&logoColor=f5c542&label=FOLLOWERS&labelColor=000000&color=f5c542" alt="GitHub followers"/>
@@ -239,9 +277,7 @@ Not a vanity dashboard. A status board for the next mission.
 
 </details>
 
----
-
-## 📟 08 · LIGHT THE SIGNAL
+<h2 align="center"><img src="./assets/hdr-signal.svg" alt="08 — Light the signal" width="100%"/></h2>
 
 <p align="center">
   <a href="mailto:sujalkumar1029@gmail.com?subject=BAT-SIGNAL">
@@ -273,16 +309,20 @@ Not a vanity dashboard. A status board for the next mission.
 <br/>
 
 ```text
-        /\                 /\
-       /  \               /  \
-      /    \             /    \
-     /      \___________/      \
-    /       /           \       \
-   /_______/             \_______\
+┌──────────────────────────────────────────────┐
+│  ACCESS GRANTED                              │
+│  ──────────────────────────────────────────  │
+│  CLEARANCE ....... RECRUITER                 │
+│  NEXT STEP ....... LIGHT THE SIGNAL          │
+│  RESPONSE TIME ... < 24 HOURS                │
+│  EXIT ............ keep scrolling, or don't  │
+└──────────────────────────────────────────────┘
 ```
 
-You scrolled to the bottom of a README, at night, on purpose. That's exactly the kind of persistence I want on the team.
+You scrolled to the bottom of a README, at night, on purpose. That is exactly the kind of persistence I want on the team.
 
 **Hiring? Light the signal → [sujalkumar1029@gmail.com](mailto:sujalkumar1029@gmail.com)**
 
 </details>
+
+<!-- signal received. now go build something. -->

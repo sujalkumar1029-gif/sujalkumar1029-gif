@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Eight field-training protocols as a 3D stack: brief, crime scene, forensics, review, blueprint, trap, rooftop, case file">
+<defs>
+  <linearGradient id="face" x1="0" y1="0" x2="0" y2="430" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#111b2a"/><stop offset="0.5" stop-color="#0a121d"/><stop offset="1" stop-color="#060b12"/>
+  </linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#f5c542" stop-opacity="0.45"/><stop offset="0.3" stop-color="#f5c542" stop-opacity="0.07"/>
+    <stop offset="0.7" stop-color="#8fc3e8" stop-opacity="0.1"/><stop offset="1" stop-color="#f5c542" stop-opacity="0.4"/>
+  </linearGradient>
+  <linearGradient id="num" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+    <stop stop-color="#fff4d0"/><stop offset="0.55" stop-color="#f5c542"/><stop offset="1" stop-color="#b8860b"/>
+  </linearGradient>
+  <pattern id="iso" width="30" height="17.3" patternUnits="userSpaceOnUse" patternTransform="skewY(30)">
+    <path d="M0 17.3V0h30" fill="none" stroke="#8fc3e8" stroke-opacity="0.05" stroke-width="1"/>
+  </pattern>
+  <filter id="drop" x="-8%" y="-12%" width="116%" height="130%"><feDropShadow dx="4" dy="6" stdDeviation="6" flood-color="#000" flood-opacity="0.5"/></filter>
+  <clipPath id="clip"><rect x="4" y="4" width="1192" height="432" rx="10"/></clipPath>
+</defs>
+<ellipse cx="600" cy="436" rx="500" ry="6" fill="#000" opacity="0.4"/>
+<rect x="6" y="9" width="1190" height="430" rx="10" fill="#1c1404"/>
+<rect x="5.2" y="7.6" width="1190" height="430" rx="10" fill="#33260a"/>
+<g filter="url(#drop)">
+  <rect x="4" y="4" width="1192" height="432" rx="10" fill="url(#face)" stroke="#3a4352" stroke-width="1.2"/>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="440" fill="url(#iso)"/>
+    <rect x="4.5" y="4.5" width="1191" height="431" rx="9.5" fill="none" stroke="url(#edge)" stroke-width="1"/>
+    <line x1="30" y1="4.8" x2="1170" y2="4.8" stroke="#ffe9a8" stroke-opacity="0.26"/>
+    <g stroke="#f5c542" stroke-width="1.3" opacity="0.45" fill="none">
+      <path d="M18 30V18h12"/><path d="M1182 18h-12v12"/><path d="M18 412v12h12"/><path d="M1182 424h-12v-12"/>
+    </g>
+
+    <text x="44" y="40" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10" letter-spacing="3.8" fill="#c9a53a">FIELD TRAINING // PROTOCOL STACK</text>
+    <circle cx="1052" cy="36" r="3" fill="#f5c542" opacity="0.8"/>
+    <text x="1062" y="39" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="8.5" letter-spacing="2.2" fill="#8a7a4a">08 LOADED</text>
+    <line x1="44" y1="58" x2="1156" y2="58" stroke="#1c2635"/>
+    <text x="44" y="76" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="8.5" letter-spacing="0.8" fill="#66707e">Learned in the field, one diff at a time. The model carries the flashlight — I still walk into the alley.</text>
+
+    <ellipse cx="181" cy="247" rx="119" ry="7" fill="#000" opacity="0.45"/><rect x="53" y="105" width="262" height="128" rx="8" fill="#1c1404"/><rect x="51" y="102" width="262" height="128" rx="8" fill="#2e220a"/><rect x="49" y="99" width="262" height="128" rx="8" fill="#40300d"/><rect x="44" y="96" width="262" height="128" rx="8" fill="url(#face)" stroke="#39414f" stroke-width="1.1"/><rect x="45" y="97" width="260" height="126" rx="7" fill="none" stroke="url(#edge)" stroke-width="1"/><line x1="60" y1="97.4" x2="290" y2="97.4" stroke="#ffe9a8" stroke-opacity="0.3"/><rect x="44" y="96" width="262" height="34" rx="8" fill="#f5c542" opacity="0.045"/><line x1="60" y1="130" x2="290" y2="130" stroke="#1c2635"/><g font-family="'Arial Narrow','Helvetica Neue',Arial,sans-serif" font-size="40" font-weight="700">
+    <text x="64" y="184.6" fill="#170f02">01</text>
+    <text x="63" y="182.4" fill="#4a3609">01</text>
+    <text x="62" y="180" fill="url(#num)">01</text>
+  </g><text x="130" y="162" font-family="'Arial Narrow','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="0.8" fill="#e6edf5">THE BRIEF</text><text x="130" y="181" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="8.5" letter-spacing="0.6" fill="#7d8899">constraints + acceptance tests</text><rect x="130" y="195" width="152" height="4" rx="2" fill="#131b27"/><rect x="130" y="195" width="28" height="4" rx="2" fill="#f5c542" opacity="0.35"/><text x="284" y="210" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="7.5" letter-spacing="1.2" fill="#5a6673">01 / 08</text><g stroke="#f5c542" stroke-width="1.2" opacity="0.4" fill="none">
+    <path d="M54 116v-9h9"/><path d="M287 107h9v9"/>
+    <path d="M54 204v9h9"/><path d="M287 213h9v-9"/>
+  </g><ellipse cx="465" cy="247" rx="119" ry="7" fill="#000" opacity="0.45"/><rect x="337" y="105" width="262" height="128" rx="8" fill="#1c1404"/><rect x="335" y="102" width="262" height="128" rx="8" fill="#2e220a"/><rect x="333" y="99" width="262" height="128" rx="8" fill="#40300d"/><rect x="328" y="96" width="262" height="128" rx="8" fill="url(#face)" stroke="#39414f" stroke-width="1.1"/><rect x="329" y="97" width="260" height="126" rx="7" fill="none" stroke="url(#edge)" stroke-width="1"/><line x1="344" y1="97.4" x2="574" y2="97.4" stroke="#ffe9a8" stroke-opacity="0.3"/><rect x="328" y="96" width="262" height="34" rx="8" fill="#f5c542" opacity="0.045"/><line x1="344" y1="130" x2="574" y2="130" stroke="#1c2635"/><g font-family="'Arial Narrow','Helvetica Neue',Arial,sans-serif" font-size="40" font-weight="700">
+    <text x="348" y="184.6" fill="#170f02">02</text>
+    <text x="347" y="182.4" fill="#4a3609">02</text>
+    <text x="346" y="180" fill="url(#num)">02</text>
+  </g><text x="414" y="162" font-family="'Arial Narrow','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="0.8" fill="#e6edf5">THE CRIME SCENE</text><text x="414" y="181" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="8.5" letter-spacing="0.6" fill="#7d8899">smallest failing repro</text><rect x="414" y="195" width="152" height="4" rx="2" fill="#131b27"/><rect x="414" y="195" width="45" height="4" rx="2" fill="#f5c542" opacity="0.43"/><text x="568" y="210" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="7.5" letter-spacing="1.2" fill="#5a6673">02 / 08</text><g stroke="#f5c542" stroke-width="1.2" opacity="0.4" fill="none">
+    <path d="M338 116v-9h9"/><path d="M571 107h9v9"/>
+    <path d="M338 204v9h9"/><path d="M571 213h9v-9"/>
+  </g><ellipse cx="749" cy="247" rx="119" ry="7" fill="#000" opacity="0.45"/><rect x="621" y="105" width="262" height="128" rx="8" fill="#1c1404"/><rect x="619" y="102" width="262" height="128" rx="8" fill="#2e220a"/><rect x="617" y="99" width="262" height="128" rx="8" fill="#40300d"/><rect x="612" y="96" width="262" height="128" rx="8" fill="url(#face)" stroke="#39414f" stroke-width="1.1"/><rect x="613" y="97" width="260" height="126" rx="7" fill="none" stroke="url(#edge)" stroke-width="1"/><line x1="628" y1="97.4" x2="858" y2="97.4" stroke="#ffe9a8" stroke-opacity="0.3"/><rect x="612" y="96" width="262" height="34" rx="8" fill="#f5c542" opacity="0.045"/><line x1="628" y1="130" x2="858" y2="130" stroke="#1c2635"/><g font-family="'Arial Narrow','Helvetica Neue',Arial,sans-serif" font-size="40" font-weight="700">
+    <text x="632" y="184.6" fill="#170f02">03</text>
+    <text x="631" y="182.4" fill="#4a3609">03</text>
+    <text x="630" y="180" fill="url(#num)">03</text>
+  </g><text x="698" y="162" font-family="'Arial Narrow','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="0.8" fill="#e6edf5">THE FORENSICS</text><text x="698" y="181" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="8.5" letter-spacing="0.6" fill="#7d8899">traceback, read bottom-up</text><rect x="698" y="195" width="152" height="4" rx="2" fill="#131b27"/><rect x="698" y="195" width="62" height="4" rx="2" fill="#f5c542" opacity="0.51"/><text x="852" y="210" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="7.5" letter-spacing="1.2" fill="#5a6673">03 / 08</text><g stroke="#f5c542" stroke-width="1.2" opacity="0.4" fill="none">
+    <path d="M622 116v-9h9"/><path d="M855 107h9v9"/>
+    <path d="M622 204v9h9"/><path d="M855 213h9v-9"/>
+  </g><ellipse cx="1033" cy="247" rx="119" ry="7" fill="#000" opacity="0.45"/><rect x="905" y="105" width="262" height="128" rx="8" fill="#1c1404"/><rect x="903" y="102" width="262" height="128" rx="8" fill="#2e220a"/><rect x="901" y="99" width="262" height="128" rx="8" fill="#40300d"/><rect x="896" y="96" width="262" height="128" rx="8" fill="url(#face)" stroke="#39414f" stroke-width="1.1"/><rect x="897" y="97" width="260" height="126" rx="7" fill="none" stroke="url(#edge)" stroke-width="1"/><line x1="912" y1="97.4" x2="1142" y2="97.4" stroke="#ffe9a8" stroke-opacity="0.3"/><rect x="896" y="96" width="262" height="34" rx="8" fill="#f5c542" opacity="0.045"/><line x1="912" y1="130" x2="1142" y2="130" stroke="#1c2635"/><g font-family="'Arial Narrow','Helvetica Neue',Arial,sans-serif" font-size="40" font-weight="700">
+    <text x="916" y="184.6" fill="#170f02">04</text>
+    <text x="915" y="182.4" fill="#4a3609">04</text>
+    <text x="914" y="180" fill="url(#num)">04</text>
+  </g><text x="982" y="162" font-family="'Arial Narrow','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="0.8" fill="#e6edf5">THE REVIEW</text><text x="982" y="181" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="8.5" letter-spacing="0.6" fill="#7d8899">every patch is a pull request</text><rect x="982" y="195" width="152" height="4" rx="2" fill="#131b27"/><rect x="982" y="195" width="79" height="4" rx="2" fill="#f5c542" opacity="0.59"/><text x="1136" y="210" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="7.5" letter-spacing="1.2" fill="#5a6673">04 / 08</text><g stroke="#f5c542" stroke-width="1.2" opacity="0.4" fill="none">
+    <path d="M906 116v-9h9"/><path d="M1139 107h9v9"/>
+    <path d="M906 204v9h9"/><path d="M1139 213h9v-9"/>
+  </g><ellipse cx="181" cy="409" rx="119" ry="7" fill="#000" opacity="0.45"/><rect x="53" y="267" width="262" height="128" rx="8" fill="#1c1404"/><rect x="51" y="264" width="262" height="128" rx="8" fill="#2e220a"/><rect x="49" y="261" width="262" height="128" rx="8" fill="#40300d"/><rect x="44" y="258" width="262" height="128" rx="8" fill="url(#face)" stroke="#39414f" stroke-width="1.1"/><rect x="45" y="259" width="260" height="126" rx="7" fill="none" stroke="url(#edge)" stroke-width="1"/><line x1="60" y1="259.4" x2="290" y2="259.4" stroke="#ffe9a8" stroke-opacity="0.3"/><rect x="44" y="258" width="262" height="34" rx="8" fill="#f5c542" opacity="0.045"/><line x1="60" y1="292" x2="290" y2="292" stroke="#1c2635"/><g font-family="'Arial Narrow','Helvetica Neue',Arial,sans-serif" font-size="40" font-weight="700">
+    <text x="64" y="346.6" fill="#170f02">05</text>
+    <text x="63" y="344.4" fill="#4a3609">05</text>
+    <text x="62" y="342" fill="url(#num)">05</text>
+  </g><text x="130" y="324" font-family="'Arial Narrow','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="0.8" fill="#e6edf5">THE BLUEPRINT</text><text x="130" y="343" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="8.5" letter-spacing="0.6" fill="#7d8899">agent scaffolds · I harden</text><rect x="130" y="357" width="152" height="4" rx="2" fill="#131b27"/><rect x="130" y="357" width="96" height="4" rx="2" fill="#f5c542" opacity="0.67"/><text x="284" y="372" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="7.5" letter-spacing="1.2" fill="#5a6673">05 / 08</text><g stroke="#f5c542" stroke-width="1.2" opacity="0.4" fill="none">
+    <path d="M54 278v-9h9"/><path d="M287 269h9v9"/>
+    <path d="M54 366v9h9"/><path d="M287 375h9v-9"/>
+  </g><ellipse cx="465" cy="409" rx="119" ry="7" fill="#000" opacity="0.45"/><rect x="337" y="267" width="262" height="128" rx="8" fill="#1c1404"/><rect x="335" y="264" width="262" height="128" rx="8" fill="#2e220a"/><rect x="333" y="261" width="262" height="128" rx="8" fill="#40300d"/><rect x="328" y="258" width="262" height="128" rx="8" fill="url(#face)" stroke="#39414f" stroke-width="1.1"/><rect x="329" y="259" width="260" height="126" rx="7" fill="none" stroke="url(#edge)" stroke-width="1"/><line x1="344" y1="259.4" x2="574" y2="259.4" stroke="#ffe9a8" stroke-opacity="0.3"/><rect x="328" y="258" width="262" height="34" rx="8" fill="#f5c542" opacity="0.045"/><line x1="344" y1="292" x2="574" y2="292" stroke="#1c2635"/><g font-family="'Arial Narrow','Helvetica Neue',Arial,sans-serif" font-size="40" font-weight="700">
+    <text x="348" y="346.6" fill="#170f02">06</text>
+    <text x="347" y="344.4" fill="#4a3609">06</text>
+    <text x="346" y="342" fill="url(#num)">06</text>
+  </g><text x="414" y="324" font-family="'Arial Narrow','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="0.8" fill="#e6edf5">THE TRAP</text><text x="414" y="343" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="8.5" letter-spacing="0.6" fill="#7d8899">failing test first</text><rect x="414" y="357" width="152" height="4" rx="2" fill="#131b27"/><rect x="414" y="357" width="113" height="4" rx="2" fill="#f5c542" opacity="0.75"/><text x="568" y="372" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="7.5" letter-spacing="1.2" fill="#5a6673">06 / 08</text><g stroke="#f5c542" stroke-width="1.2" opacity="0.4" fill="none">
+    <path d="M338 278v-9h9"/><path d="M571 269h9v9"/>
+    <path d="M338 366v9h9"/><path d="M571 375h9v-9"/>
+  </g><ellipse cx="749" cy="409" rx="119" ry="7" fill="#000" opacity="0.45"/><rect x="621" y="267" width="262" height="128" rx="8" fill="#1c1404"/><rect x="619" y="264" width="262" height="128" rx="8" fill="#2e220a"/><rect x="617" y="261" width="262" height="128" rx="8" fill="#40300d"/><rect x="612" y="258" width="262" height="128" rx="8" fill="url(#face)" stroke="#39414f" stroke-width="1.1"/><rect x="613" y="259" width="260" height="126" rx="7" fill="none" stroke="url(#edge)" stroke-width="1"/><line x1="628" y1="259.4" x2="858" y2="259.4" stroke="#ffe9a8" stroke-opacity="0.3"/><rect x="612" y="258" width="262" height="34" rx="8" fill="#f5c542" opacity="0.045"/><line x1="628" y1="292" x2="858" y2="292" stroke="#1c2635"/><g font-family="'Arial Narrow','Helvetica Neue',Arial,sans-serif" font-size="40" font-weight="700">
+    <text x="632" y="346.6" fill="#170f02">07</text>
+    <text x="631" y="344.4" fill="#4a3609">07</text>
+    <text x="630" y="342" fill="url(#num)">07</text>
+  </g><text x="698" y="324" font-family="'Arial Narrow','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="0.8" fill="#e6edf5">THE ROOFTOP</text><text x="698" y="343" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="8.5" letter-spacing="0.6" fill="#7d8899">docker · env · cloud</text><rect x="698" y="357" width="152" height="4" rx="2" fill="#131b27"/><rect x="698" y="357" width="130" height="4" rx="2" fill="#f5c542" opacity="0.83"/><text x="852" y="372" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="7.5" letter-spacing="1.2" fill="#5a6673">07 / 08</text><g stroke="#f5c542" stroke-width="1.2" opacity="0.4" fill="none">
+    <path d="M622 278v-9h9"/><path d="M855 269h9v9"/>
+    <path d="M622 366v9h9"/><path d="M855 375h9v-9"/>
+  </g><ellipse cx="1033" cy="409" rx="119" ry="7" fill="#000" opacity="0.45"/><rect x="905" y="267" width="262" height="128" rx="8" fill="#1c1404"/><rect x="903" y="264" width="262" height="128" rx="8" fill="#2e220a"/><rect x="901" y="261" width="262" height="128" rx="8" fill="#40300d"/><rect x="896" y="258" width="262" height="128" rx="8" fill="url(#face)" stroke="#39414f" stroke-width="1.1"/><rect x="897" y="259" width="260" height="126" rx="7" fill="none" stroke="url(#edge)" stroke-width="1"/><line x1="912" y1="259.4" x2="1142" y2="259.4" stroke="#ffe9a8" stroke-opacity="0.3"/><rect x="896" y="258" width="262" height="34" rx="8" fill="#f5c542" opacity="0.045"/><line x1="912" y1="292" x2="1142" y2="292" stroke="#1c2635"/><g font-family="'Arial Narrow','Helvetica Neue',Arial,sans-serif" font-size="40" font-weight="700">
+    <text x="916" y="346.6" fill="#170f02">08</text>
+    <text x="915" y="344.4" fill="#4a3609">08</text>
+    <text x="914" y="342" fill="url(#num)">08</text>
+  </g><text x="982" y="324" font-family="'Arial Narrow','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="0.8" fill="#e6edf5">THE CASE FILE</text><text x="982" y="343" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="8.5" letter-spacing="0.6" fill="#7d8899">runbook + known issues</text><rect x="982" y="357" width="152" height="4" rx="2" fill="#131b27"/><rect x="982" y="357" width="147" height="4" rx="2" fill="#f5c542" opacity="0.91"/><text x="1136" y="372" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="7.5" letter-spacing="1.2" fill="#5a6673">08 / 08</text><g stroke="#f5c542" stroke-width="1.2" opacity="0.4" fill="none">
+    <path d="M906 278v-9h9"/><path d="M1139 269h9v9"/>
+    <path d="M906 366v9h9"/><path d="M1139 375h9v-9"/>
+  </g>
+
+    <text x="44" y="418" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="8" letter-spacing="2.2" fill="#4d5866">META-SKILL · KNOWING WHICH PROTOCOL THE MOMENT CALLS FOR</text>
+  </g>
+</g>
+</svg>
